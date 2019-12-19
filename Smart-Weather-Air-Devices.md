@@ -1,6 +1,6 @@
 # Overview
 
-Both the **Smart Weather Air Websocket Device** and the **Smart Weather Air UDP Device* expose the following states, which are based upon "air" observations as defined in the WeatherFlow Smart Weather API. Values returned for each state may differ based on whether you make use of the Websocket or the UDP device. See the [API documentation](https://weatherflow.github.io/SmartWeather/api/) and the Weather Flow [community forum](https://community.weatherflow.com/) for more specific details on these observations.
+Both the **Smart Weather Air Websocket Device** and the **Smart Weather Air UDP Device** expose the following states, which are based upon "air" observations as defined in the WeatherFlow Smart Weather API. Values returned for each state may differ based on whether you make use of the Websocket or the UDP device. See the [API documentation](https://weatherflow.github.io/SmartWeather/api/) and the Weather Flow [community forum](https://community.weatherflow.com/) for more specific details on these observations.
 
 ## States
 
