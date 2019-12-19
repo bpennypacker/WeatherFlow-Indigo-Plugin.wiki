@@ -59,4 +59,4 @@ Use the Debug option sparingly as it will log all events received by the plugin 
 
 # Devices
 
-To be continued...
+* [[Smart Weather Air Websocket|Smart Weather Air Devices]] and [[Smart Weather Air UDP|Smart Weather Air Devices]] Devices
