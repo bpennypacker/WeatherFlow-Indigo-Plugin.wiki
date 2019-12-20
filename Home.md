@@ -61,4 +61,8 @@ Use the Debug option sparingly as it will log all events received by the plugin 
 
 # Devices
 
+The following pages provide an overview of the Indigo states that are provided by each device in the plugin. For more specific information on each state please visit the [WeatherFlow community forum](https://community.weatherflow.com/) as well as the [WeatherFlow's public API](https://weatherflow.github.io/SmartWeather/api/) documentation:
+
 * [[Smart Weather Air Websocket|Smart Weather Air Devices]] and [[Smart Weather Air UDP|Smart Weather Air Devices]] Devices
+
+* [[Smart Weather Sky Websocket|Smart Weather Sky Devices]] and [[Smart Weather Sky UDP|Smart Weather Sky Devices]] Devices
