@@ -20,12 +20,14 @@ Using WeatherFlow via Websockets:
 * Requires you to know the Station ID WeatherFlow has assigned to your Smart Home Weather Station.
 * Requires your Smart Home Weather Station to be configured for public access.
 * Sends most weather observations approximately once a minute, with wind, precipitation, and lighting events as warranted.
+* WeatherFlow does not currently assign versions to [their websocket API](https://weatherflow.github.io/SmartWeather/api/ws.html). Websocket support in this plugin is based on the API as it was defined in December, 2019. 
 
 Using WeatherFlow via UDP:
 * Provides access to the raw data from your Smart Home Weather Station.
 * Does not include curated data based on their CL algorithms or additional data based on their derived metrics.
 * Requires that your Smart Home Weather Station hub is on the same physical network as your Indigo server in order for it to receive UDP broadcasts from the hub.
 * Sends weather observations more often than via Websockets.
+* UDP support in this plugin is based on [version 114 of their UDP API](https://weatherflow.github.io/SmartWeather/api/udp/v114/).
 
 ## Using WeatherFlow via Websockets
 
