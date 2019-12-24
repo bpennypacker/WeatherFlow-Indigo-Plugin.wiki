@@ -66,3 +66,5 @@ The following pages provide an overview of the Indigo states that are provided b
 * [[Smart Weather Air Websocket|Smart Weather Air Devices]] and [[Smart Weather Air UDP|Smart Weather Air Devices]] Devices
 
 * [[Smart Weather Sky Websocket|Smart Weather Sky Devices]] and [[Smart Weather Sky UDP|Smart Weather Sky Devices]] Devices
+
+* [[Smart Weather Rapid Wind Websocket|Smart Weather Rapid Wind Devices]] and [[Smart Weather Rapid Wind UDP|Smart Weather Rapid Wind Devices]] Devices
