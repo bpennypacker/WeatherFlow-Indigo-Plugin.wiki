@@ -9,6 +9,9 @@ The display names of each state are listed below, along with the id of the state
 ### Timestamp (timestamp)
 This provides the epoch time (seconds since January 1, 1970, 00:00:00 UTC) of the most recent air observation.
 
+### Formatted Date/Time (formatted_datetime)
+The time of the most recent air observation formatted as defined in the Plugin configuration. 
+
 ### Station Pressure (pressure)
 Air pressure in millbars (MB)
 
