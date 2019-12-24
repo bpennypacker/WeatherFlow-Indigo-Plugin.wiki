@@ -7,7 +7,10 @@ Both the **Smart Weather Sky Websocket Device** and the **Smart Weather Sky UDP 
 The display names of each state are listed below, along with the id of the state in parenthesis.
 
 ### Timestamp (timestamp)
-This provides the epoch time (seconds since January 1, 1970, 00:00:00 UTC) of the most recent air observation.
+This provides the epoch time (seconds since January 1, 1970, 00:00:00 UTC) of the most recent sky observation.
+
+### Formatted Date/Time (formatted_datetime)
+The time of the most recent sky observation formatted as defined in the Plugin configuration. 
 
 ### Illuminance (illuminance)
 Illuminance in Lux
@@ -70,6 +73,9 @@ This state is updated only after the entire observation has been processed and a
 ### Time of last precipitation (last_precip)
 This provides the epoch time (seconds since January 1, 1970, 00:00:00 UTC) of the most recent rain event received. ("evt_precip" in the WeatherFlow API)
 
+### Formatted Date/Time of last precipitation (last_precip_formatted)
+The time of the most recent rain event formatted as defined in the Plugin configuration. 
+
 ### Raw Precipitation Data (raw_precip)
 This state contains the JSON of the complete "evt_precip" event that was received.
 
@@ -77,6 +83,9 @@ This state contains the JSON of the complete "evt_precip" event that was receive
 
 ### Time of last lightning strike (last_strike)
 This provides the epoch time (seconds since January 1, 1970, 00:00:00 UTC) of the most recent lightning event received. ("evt_strike" in the WeatherFlow API)
+
+### Formatted Date/Time of last lightning strike (last_srike_formatted)
+The time of the most recent lightning event formatted as defined in the Plugin configuration. 
 
 ### Distance to last lightning strike (strike_distance)
 Distance in kilometers to the last lightning strike.
