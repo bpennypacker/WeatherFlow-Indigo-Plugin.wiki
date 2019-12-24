@@ -57,6 +57,9 @@ Double-click on the plugin to install it in Indigo just as you would any other p
 
 Whether or not you enable the Websocket or UDP options you will still be able to create both Websocket and UDP devices within Indigo. Those devices simply will not receive any notifications of any sort until you enable the options in the Plugin configuration dialog.
 
+The Plugin configuration dialog also allows you to customize a date/time format string that is used by all the devices to provide you with formatted date/time values so you do not have to perform these conversions yourself. 
+The formatting string uses standard Python formatting as [defined here](https://strftime.org/). The default formatting value of "%c" represents your locale's default date/time format (e.g. "Tue Dec 24 07:06:05 2019").
+
 Use the Debug option sparingly as it will log all events received by the plugin as well as other low level information. Unless you are actively troubleshooting an issue it is best to leave this option disabled.
 
 # Devices
