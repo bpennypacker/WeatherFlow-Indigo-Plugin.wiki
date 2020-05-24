@@ -2,6 +2,8 @@
 
 Both the **Smart Weather Rapid Wind Websocket Device** and the **Smart Weather Rapid Wind UDP Device** expose the following states, which are based upon "rapid_wind" observations as defined in the WeatherFlow Smart Weather API. Values returned for each state may differ based on whether you make use of the Websocket or the UDP device. See the [API documentation](https://weatherflow.github.io/SmartWeather/api/) and the Weather Flow [community forum](https://community.weatherflow.com/) for more specific details on these observations.
 
+The Rapid Wind device is associated with the WeatherSmart Sky and Tempest weather stations. When you define a Rapid Wind device you select either the Sky or Tempest station from which those events are generated.
+
 ## States
 
 The display names of each state are listed below, along with the id of the state in parenthesis.
