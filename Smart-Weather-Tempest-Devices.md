@@ -68,7 +68,7 @@ Current battery voltage of the Tempest device
 Time since last report in minutes
 
 ### Raw Observation Data (raw_obs)
-This state is updated with a string containing the JSON of the complete notification obtained from either the Websocket or UDP. The exact format of the data will vary depending on the source of the data, firmware level of your device, etc. See the [API documentation](https://weatherflow.github.io/SmartWeather/api/) for more detailed information on what is provided in this data.
+This state is updated with a string containing the JSON of the complete notification obtained from either the Websocket or UDP. The exact format of the data will vary depending on the source of the data, firmware level of your device, etc. See the [API documentation](https://weatherflow.github.io/SmartWeather/api/) for more detailed information on what is provided in this data, as well as [[this page|Websocket summary data]] on accessing the summary data that may appear in observations.
 
 This state is updated only after the entire observation has been processed and all the above states have also been updated as a result of the current observation.
 
