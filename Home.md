@@ -30,11 +30,17 @@ Using WeatherFlow via UDP:
 
 ## Using WeatherFlow via Websockets
 
-Before installing the plugin, visit the [WeatherFlow map](https://smartweather.weatherflow.com/map) and locate your device on it. When you click on the icon for your device a window should appear with the name of your station at the top and the current weather conditions. Click on the name of your station and a new window should open that provides another view of the weather. The URL should look something like this:
+Before installing the plugin you will need two things from [the Tempest website](https://tempestwx.com). Create an account if you don't already have one then log into the account. The two things you need are:
 
-      https://smartweather.weatherflow.com/station/9813/grid
+1.  A Personal Use Token. Click on the _Settings_ option in the top menu, then scroll to the bottom and click on _[Data Authorizations](https://tempestwx.com/settings/tokens)_. Create a new token and name it something like "Indigo". You will be prompted for this in the plugin settings when you install the plugin in Indigo.
+
+2. Your Station ID. Visit the [WeatherFlow map](https://tempestwx.com/map) and locate your device on it. When you click on the icon for your device a window should appear with the name of your station at the top and the current weather conditions. Click on the name of your station and a new window should open that provides another view of the weather. The URL should look something like this:
+
+      https://tempestwx.com/station/9813/grid
 
 Your Station ID is the number in the URL, in this case 9813. You will be prompted for this in the plugin settings when you install the plugin in Indigo.
+
+NOTE: Previous versions of the plug-in did not require a Personal Use Token because WeatherFlow had not implemented them at the time. Previously the plug-in relied on a shared development token that all WeatherFlow developers used. The plug-in will still attempt to use this developer token if you do not generate and use your own token, and will display a warning message in the Indigo log encouraging you to create your own token. The development token will eventually be deprecated and removed in a future version of the plug-in, at which time a custon Personal Use Token will be required.
 
 ## Using WeatherFlow via UDP
 
